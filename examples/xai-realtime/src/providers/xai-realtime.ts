@@ -408,7 +408,7 @@ export function createXaiRealtimeBridge(
         console.log(chalk.yellow('[xAI] bridge stopped'));
     };
 
-    const wsUrl = `wss://api.x.ai/v1/realtime?model=${config.model ?? 'grok-voice-latest'}`;
+    const wsUrl = `wss://api.x.ai/v1/realtime?model=${config.model ?? 'grok-voice-3.0'}`;
     ws = new WebSocket(wsUrl, {
         headers: { Authorization: `Bearer ${config.xaiApiKey}` },
     });

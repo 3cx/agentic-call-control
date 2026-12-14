@@ -11,7 +11,7 @@ export interface AppConfig {
   initialGreeting: string;
   speakOnRouteFailure: boolean;
   routeFailureUserReply: string;
-  /** Realtime model. Default: qwen3.5-omni-plus-realtime */
+  /** Realtime model. Default: qwen3.8-omni-flash-realtime */
   realtimeModel?: string;
   /** Fallback voice; agent profile voice takes priority */
   realtimeVoice?: string;

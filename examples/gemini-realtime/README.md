@@ -49,7 +49,7 @@ geminiApiKey: your-gemini-api-key
 geminiVoice: Kore
 
 # Gemini model
-geminiModel: models/gemini-3.1-flash-live-preview
+geminiModel: models/gemini-4-live
 
 # Agent profile — loads from agents/<name>.yaml
 agentProfile: receptionist
@@ -77,7 +77,7 @@ Agent behavior is configured via `agentProfile` — see [Agent profiles](../../R
 ```
 Incoming call on 3CX
   └─ WebSocket event → call-store.ts (orchestrator)
-       └─ gemini-live.ts → Gemini Live API WebSocket (gemini-3.1-flash-live)
+       └─ gemini-live.ts → Gemini Live API WebSocket (gemini-4-live)
             ├─ audio 8 kHz → upsample 16 kHz → model input
             ├─ tool calls → tool-executor
             │                ├─ local tools (transfer/voicemail/drop/screening) → routing
@@ -139,7 +139,7 @@ wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.G
 ### Session Configuration
 
 On connect, the `setup` message configures:
-- **model** — from config (default: `models/gemini-3.1-flash-live-preview`)
+- **model** — from config (default: `models/gemini-4-live`)
 - **voice** — from config (`Kore`, `Charon`, `Fenrir`, etc.)
 - **systemInstruction** — rendered from agent profile (Mustache template)
 - **tools** — merged local + MCP function declarations

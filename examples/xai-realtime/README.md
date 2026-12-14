@@ -42,8 +42,8 @@ appSecret: your-3cx-app-secret
 pbxBase: https://your-pbx.3cx.eu:5001
 
 xaiApiKey: xai-your-api-key
-# xaiModel: grok-voice-latest
-# xaiVoice: tara
+# xaiModel: grok-voice-3.0
+# xaiVoice: eve
 
 agentProfile: receptionist
 companyName: Your Company
@@ -127,7 +127,7 @@ Authorization: Bearer <API_KEY>
 ### Session Configuration
 
 On connect, `session.update` configures:
-- **voice** — from config (`tara`, `nova`, etc.)
+- **voice** — from config (`eve`, `ara`, `rex`, `sal`, `leo`)
 - **instructions** — rendered from agent profile (Mustache template)
 - **tools** — merged local + MCP function definitions
 - **turn_detection** — `server_vad` with configurable `silence_duration_ms`

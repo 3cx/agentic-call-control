@@ -10,7 +10,7 @@ export interface QwenRealtimeConfig {
     apiKey: string;
     /** Base URL without trailing slash, e.g. https://dashscope-intl.aliyuncs.com */
     baseUrl: string;
-    /** Default: qwen3.5-omni-flash-realtime */
+    /** Default: qwen3.8-omni-flash-realtime */
     model?: string;
     /** Voice name, e.g. "Ethan", "Serena", "Cherry" */
     voice: string;
@@ -418,7 +418,7 @@ export function createQwenRealtimeBridge(
         console.log(chalk.yellow('[Qwen Realtime] bridge stopped'));
     };
 
-    const model = config.model ?? 'qwen3.5-omni-flash-realtime';
+    const model = config.model ?? 'qwen3.8-omni-flash-realtime';
     const wsBase = config.baseUrl.replace(/^http/, 'ws');
     const wsUrl = `${wsBase}/api-ws/v1/realtime?model=${model}`;
 

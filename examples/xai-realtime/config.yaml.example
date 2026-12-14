@@ -5,12 +5,12 @@ pbxBase: https://your-pbx.3cx.eu:5001
 # xAI Grok Voice Agent API key — get from https://console.x.ai
 xaiApiKey: xai-your-api-key
 
-# xAI realtime model (default: grok-voice-latest)
-# xaiModel: grok-voice-latest
+# xAI realtime model (default: grok-voice-3.0)
+# xaiModel: grok-voice-3.0
 
 # xAI voice fallback when the agent profile has no voice field.
 # Profile voice takes priority (see voice in agents/<profile>.yaml).
-# xaiVoice: tara
+# xaiVoice: eve
 
 # Server-side VAD silence duration in ms (default: 500)
 # xaiVadSilenceDurationMs: 500

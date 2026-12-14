@@ -36,7 +36,7 @@ export interface OpenAiBridgeHandle {
     stop: () => void;
 }
 
-const DEFAULT_INPUT_TRANSCRIPTION_MODEL = 'gpt-4o-transcribe';
+const DEFAULT_INPUT_TRANSCRIPTION_MODEL = 'gpt-live-transcribe';
 
 export function createOpenAiRealtimeBridge(
     participant: Participant,
@@ -45,7 +45,7 @@ export function createOpenAiRealtimeBridge(
 ): OpenAiBridgeHandle {
     const log = config.logger ?? createNoopLogger();
     const appConfig = config.appConfig;
-    const model = appConfig.openaiModel ?? 'gpt-realtime-2';
+    const model = appConfig.openaiModel ?? 'gpt-realtime-2.1';
     const voice = config.voice ?? appConfig.openaiVoice ?? 'alloy';
     const pcmFormat = { type: 'audio/pcm', rate: 24000 };
 

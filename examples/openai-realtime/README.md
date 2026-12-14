@@ -21,7 +21,7 @@ Create API credentials so the agent can control calls on your PBX:
 
 ### OpenAI API Key
 
-Get an API key from [OpenAI API Keys](https://platform.openai.com/api-keys) with access to the Realtime API (`gpt-realtime-2` or later).
+Get an API key from [OpenAI API Keys](https://platform.openai.com/api-keys) with access to the Realtime API (`gpt-realtime-2.1` or later).
 
 ---
 
@@ -42,7 +42,7 @@ appSecret: your-3cx-app-secret
 pbxBase: https://your-pbx.3cx.eu:5001
 
 openaiApiKey: sk-your-openai-api-key
-# openaiModel: gpt-realtime-2
+# openaiModel: gpt-realtime-2.1
 # openaiVoice: alloy
 
 agentProfile: receptionist
@@ -70,7 +70,7 @@ Agent behavior is configured via `agentProfile` — see [Agent profiles](../../R
 ```
 Incoming call on 3CX
   └─ WebSocket event → call-store.ts (orchestrator)
-       └─ openai-realtime.ts → OpenAI Realtime API WebSocket (gpt-realtime-2)
+       └─ openai-realtime.ts → OpenAI Realtime API WebSocket (gpt-realtime-2.1)
             ├─ audio 8 kHz → upsample 24 kHz → model input
             ├─ model output 24 kHz → downsample 8 kHz → caller audio
             ├─ tool calls → tool-executor.ts → local tools + MCP
@@ -94,11 +94,11 @@ Incoming call on 3CX
 | Key | Description |
 |-----|-------------|
 | `openaiApiKey` | OpenAI API key |
-| `openaiModel` | Realtime model (default: `gpt-realtime-2`) |
+| `openaiModel` | Realtime model (default: `gpt-realtime-2.1`) |
 | `openaiVoice` | Voice name (default: `alloy`) |
 | `openaiVadSilenceDurationMs` | Server VAD silence duration |
 | `openaiVadThreshold` | Server VAD threshold |
-| `openaiInputTranscriptionModel` | Caller transcript model (default: `gpt-4o-transcribe`; use `none` to disable) |
+| `openaiInputTranscriptionModel` | Caller transcript model (default: `gpt-live-transcribe`; use `none` to disable) |
 | `openaiInputTranscriptionLanguage` | Optional language hint (`en`, etc.) |
 | `voiceBehavior.silenceThreshold` | Mic noise gate (peak amplitude, default 1500) |
 | `voiceBehavior.firstUtteranceDelayMs` | Delay before greeting (default 400 ms) |

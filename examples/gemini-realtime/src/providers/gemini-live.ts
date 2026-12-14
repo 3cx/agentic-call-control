@@ -68,7 +68,7 @@ export function createGeminiLiveBridge(
     };
 
     const sendSetup = () => {
-        const model = config.model ?? 'models/gemini-3.1-flash-live-preview';
+        const model = config.model ?? 'models/gemini-4-live';
 
         const normalized = normalizeToolDefinitions(config.localTools, 'gemini');
         const functionDeclarations = normalized.tools.map((tool) => ({

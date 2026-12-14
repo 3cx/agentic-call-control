@@ -29,7 +29,7 @@ async function main() {
         process.exit(1);
     }
 
-    console.log(chalk.cyan(`   xAI Voice: ${profile?.voice ?? appconfig.xaiVoice ?? 'tara'}`));
+    console.log(chalk.cyan(`   xAI Voice: ${profile?.voice ?? appconfig.xaiVoice ?? 'eve'}`));
 
     const client = new CallControlClient({
         pbxBase: appconfig.pbxBase,
