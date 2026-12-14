@@ -1,7 +1,7 @@
 /**
  * Grok-specific enrichments for tool results.
  *
- * Grok (grok-voice-latest) has known reliability issues with autonomous tool calling —
+ * Grok (grok-voice-3.0) has known reliability issues with autonomous tool calling —
  * it tends to announce actions in speech without actually invoking the tool.
  * These utilities inject explicit routing rules directly into MCP tool results so the
  * model receives them as structured data rather than system prompt instructions,

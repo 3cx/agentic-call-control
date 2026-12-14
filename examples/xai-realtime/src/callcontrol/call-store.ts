@@ -109,7 +109,7 @@ export function createCallStore(
             {
                 xaiApiKey: appConfig.xaiApiKey,
                 model: appConfig.xaiModel,
-                voice: profile?.voice ?? appConfig.xaiVoice ?? 'tara',
+                voice: profile?.voice ?? appConfig.xaiVoice ?? 'eve',
                 instructions,
                 vadSilenceDurationMs: appConfig.xaiVadSilenceDurationMs,
                 localTools: allTools,

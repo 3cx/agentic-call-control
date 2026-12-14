@@ -6,9 +6,8 @@ pbxBase: https://your-pbx.3cx.eu:5001
 openaiApiKey: sk-your-openai-api-key
 
 # OpenAI Realtime model
-openaiModel: gpt-realtime-2 # Reasoning model with tool use (current default in the code)
-# openaiModel: gpt-realtime-2.1 # Latest — reasoning model with tool use
-# openaiModel: gpt-realtime-2.1-mini # Reasoning model with tool use, cost-efficient
+openaiModel: gpt-realtime-2.1 # Reasoning model with tool use
+# openaiModel: gpt-realtime-2.1-mini # Cost-efficient
 
 # OpenAI voice fallback when the agent profile has no voice field.
 # Profile voice takes priority (see voice in agents/<profile>.yaml).
@@ -21,10 +20,10 @@ openaiVadSilenceDurationMs: 500
 # own speech is getting falsely interrupted by background noise/echo.
 openaiVadThreshold: 0.6
 
-# Caller speech transcription for [User] logs (default: gpt-4o-transcribe).
-# gpt-4o-transcribe — best accuracy; gpt-4o-mini-transcribe — cheaper/faster.
+# Caller speech transcription for [User] logs (default: gpt-live-transcribe).
+# gpt-live-transcribe — low latency; gpt-realtime-whisper — streaming alternative.
 # Set to "none" to disable caller transcript logging.
-openaiInputTranscriptionModel: gpt-4o-transcribe
+openaiInputTranscriptionModel: gpt-live-transcribe
 openaiInputTranscriptionLanguage: en
 
 # --- Agent Profile (recommended) ---

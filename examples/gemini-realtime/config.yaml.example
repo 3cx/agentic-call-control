@@ -9,8 +9,8 @@ geminiApiKey: your-gemini-api-key
 # Profile voice takes priority (see voice in agents/<profile>.yaml).
 # geminiVoice: Kore
 
-# Gemini model (default: models/gemini-3.1-flash-live-preview)
-geminiModel: models/gemini-3.1-flash-live-preview
+# Gemini model (default: models/gemini-4-live)
+geminiModel: models/gemini-4-live
 
 # Server-side VAD silence duration in ms (default: 500)
 geminiSilenceDurationMs: 500

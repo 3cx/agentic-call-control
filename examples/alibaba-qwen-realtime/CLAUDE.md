@@ -70,7 +70,7 @@ src/
 | Field | Notes |
 |-------|-------|
 | `dashscopeBaseUrl` | `https://dashscope-intl.aliyuncs.com` (Singapore) or `https://dashscope.aliyuncs.com` (mainland China) — API keys are region-locked; use the URL matching where your key was created |
-| `realtimeModel` | `qwen3.5-omni-plus-realtime` (reliable tool calls) or `qwen3.5-omni-flash-realtime` (cheaper, may vocalize tools) |
+| `realtimeModel` | `qwen3.8-omni-flash-realtime` |
 | `realtimeVoice` | Fallback voice; profile `voice` overrides |
 | `realtimeVadSilenceDurationMs` | Server VAD silence threshold (optional, model default if omitted) |
 | `agentProfile` | Loads `agents/<name>.yaml`. Mutually exclusive with `agentInstructions`. |
@@ -95,7 +95,7 @@ src/
 ## Troubleshooting
 
 - **WebSocket fails**: check `dashscopeApiKey` (starts with `sk-`), `dashscopeBaseUrl` matches region, network connectivity
-- **Model vocalizes tool calls**: switch to `qwen3.5-omni-plus-realtime`, clarify tool descriptions
+- **Model vocalizes tool calls**: clarify tool descriptions and the agent instructions
 - **Transfer blocked**: ensure `update_screening` called with all fields (`name`, `company`, `reason`)
 - **Choppy audio**: check CPU usage (real-time resampling), verify 3CX stream stable
 - **MCP tools not used**: verify MCP manager connected (startup log), tools listed in session update, clear descriptions in instructions

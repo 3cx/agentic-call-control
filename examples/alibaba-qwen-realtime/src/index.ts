@@ -11,7 +11,7 @@ async function main() {
     console.log(chalk.cyan('alibaba-qwen-realtime starting'));
     console.log(chalk.cyan(`   3CX PBX: ${appconfig.pbxBase}`));
     console.log(chalk.cyan(`   DashScope: ${appconfig.dashscopeBaseUrl}`));
-    console.log(chalk.cyan(`   Model: ${appconfig.realtimeModel ?? 'qwen3.5-omni-plus-realtime'}`));
+    console.log(chalk.cyan(`   Model: ${appconfig.realtimeModel ?? 'qwen3.8-omni-flash-realtime'}`));
 
     let profile: AgentProfile | null = null;
 

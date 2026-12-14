@@ -47,7 +47,7 @@ pbxBase: https://your-pbx.3cx.eu:5001  # Your PBX FQDN
 # Alibaba DashScope API key — https://dashscope.console.aliyun.com/
 dashscopeApiKey: sk-your-dashscope-api-key
 dashscopeBaseUrl: https://dashscope-intl.aliyuncs.com  # API keys are region-locked — use https://dashscope.aliyuncs.com for mainland China keys
-realtimeModel: qwen3.5-omni-plus-realtime
+realtimeModel: qwen3.8-omni-flash-realtime
 realtimeVoice: male-qn-qingse  # male-qn-qingse | female-shaonv | male-qn-jingying | female-tianmei
 realtimeVadSilenceDurationMs: 800  # Server-side VAD silence threshold (optional)
 
@@ -123,7 +123,7 @@ const customMcpRouter = await connectCustomMcpServers(
 |---|---|
 | `dashscopeApiKey` | Your Alibaba Cloud DashScope API key |
 | `dashscopeBaseUrl` | `https://dashscope-intl.aliyuncs.com` (Singapore) or `https://dashscope.aliyuncs.com` (mainland China) — **API keys are region-locked**; use the URL matching where your key was created |
-| `realtimeModel` | e.g. `qwen3.5-omni-plus-realtime` |
+| `realtimeModel` | e.g. `qwen3.8-omni-flash-realtime` |
 | `realtimeVoice` | Voice (default: `male-qn-qingse`) — `male-qn-qingse`, `female-shaonv`, `male-qn-jingying`, `female-tianmei` |
 | `realtimeVadSilenceDurationMs` | Server-side VAD silence threshold in milliseconds (optional, model uses default if not specified) |
 | `agentProfile` | Loads agent persona from `agents/<name>.yaml` |

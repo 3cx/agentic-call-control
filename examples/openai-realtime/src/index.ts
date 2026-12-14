@@ -11,7 +11,7 @@ import type { AgentProfile } from './agent/agent-profiles.ts';
 async function main() {
     console.log(chalk.cyan('openai-realtime starting'));
     console.log(chalk.cyan(`   3CX PBX: ${appconfig.pbxBase}`));
-    console.log(chalk.cyan(`   OpenAI model: ${appconfig.openaiModel ?? 'gpt-realtime-2'}`));
+    console.log(chalk.cyan(`   OpenAI model: ${appconfig.openaiModel ?? 'gpt-realtime-2.1'}`));
 
     if (!appconfig.openaiApiKey) {
         console.error(chalk.red('Error: openaiApiKey is missing in config.yaml'));

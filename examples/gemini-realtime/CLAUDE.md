@@ -15,7 +15,7 @@ yarn lint
 
 An AI voice agent that connects to 3CX PBX via the CallControl SDK and uses **Google Gemini Live** for real-time voice interaction — a single WebSocket handles STT, LLM reasoning, and TTS simultaneously.
 
-- **Voice**: Gemini Live API (`gemini-3.1-flash-live-preview`) — bidirectional audio WebSocket with server-side VAD
+- **Voice**: Gemini Live API (`gemini-4-live`) — bidirectional audio WebSocket with server-side VAD
 - **Audio**: 3CX streams PCM 8 kHz 16-bit mono; upsampled to 16 kHz for Gemini input, Gemini outputs 24 kHz downsampled to 8 kHz for 3CX
 - **Agent profiles**: YAML config with Mustache prompt templates in separate `.mustache` files
 - **Tools**: local SDK-backed tools (transfer, drop, voicemail, screening) + MCP tools (phonebook, contacts)

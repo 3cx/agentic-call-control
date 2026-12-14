@@ -47,7 +47,7 @@ pbxBase: https://your-pbx.3cx.eu:5001  # 你的 PBX FQDN
 # 阿里云 DashScope API 密钥 — https://dashscope.console.aliyun.com/
 dashscopeApiKey: sk-your-dashscope-api-key
 dashscopeBaseUrl: https://dashscope-intl.aliyuncs.com  # API 密钥与地区绑定 — 中国大陆地区密钥请使用 https://dashscope.aliyuncs.com
-realtimeModel: qwen3.5-omni-plus-realtime
+realtimeModel: qwen3.8-omni-flash-realtime
 realtimeVoice: male-qn-qingse  # male-qn-qingse | female-shaonv | male-qn-jingying | female-tianmei
 realtimeVadSilenceDurationMs: 800  # 服务端 VAD 静音阈值（可选）
 
@@ -124,7 +124,7 @@ createCallStore(client, appconfig, mcpToolsQwen, mcpCaller);
 |---|---|
 | `dashscopeApiKey` | 阿里云 DashScope API 密钥 |
 | `dashscopeBaseUrl` | `https://dashscope-intl.aliyuncs.com`（新加坡）或 `https://dashscope.aliyuncs.com`（中国大陆）— **API 密钥与地区绑定**，请使用与密钥创建地区匹配的 URL |
-| `realtimeModel` | 例如 `qwen3.5-omni-plus-realtime` |
+| `realtimeModel` | 例如 `qwen3.8-omni-flash-realtime` |
 | `realtimeVoice` | 语音（默认：`male-qn-qingse`）——`male-qn-qingse`、`female-shaonv`、`male-qn-jingying`、`female-tianmei` |
 | `realtimeVadSilenceDurationMs` | 服务端 VAD 静音阈值（毫秒，可选，未指定时使用模型默认值） |
 | `agentProfile` | 从 `agents/<name>.yaml` 加载代理人设 |
